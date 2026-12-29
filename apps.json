@@ -1,1 +1,9 @@
-https://github.com/pawitno/manager-store/releases/download/V1.0/youtube_tizen.apk
+[
+  {
+    "nama": "YouTube Tizen",
+    "versi": "1.0",
+    "deskripsi": "Ukuran: 37.4 MB",
+    "ikon": "https://raw.githubusercontent.com/pawitno/manager-store/main/youtube.png",
+    "url_apk": "https://github.com/pawitno/manager-store/releases/download/V1.0/youtube_tizen.apk"
+  }
+]
