@@ -6,4 +6,11 @@
     "ikon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTafQNkoiJr88FU9e7qphLSQx7H7_1_oxYjE96Oq37PbA&s",
     "url_apk": "https://github.com/pawitno/manager-store/releases/download/V1.0/youtube_tizen.apk"
   }
+  {
+    "nama": "rbtv.apk",
+    "versi": "1.0",
+    "deskripsi": "Ukuran: 12,9 MB",
+    "ikon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJcnY0Hny1jywfjs1KDtvp-JBP7OExDeJfKwsJCtjh0w&s=10",
+    "url_apk": "https://github.com/pawitno/manager-store/releases/download/V1.0/rbtv.apk"
+  }
 ]
